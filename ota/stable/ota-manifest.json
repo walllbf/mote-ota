@@ -1,0 +1,27 @@
+{
+  "channel": "stable",
+  "notes_url": "https://github.com/walllbf/mote-ota/releases/tag/v0.3.0",
+  "targets": {
+    "darwin-arm64": {
+      "sha256": "346c3d5fa11fc9b7b9a3c9f5e684b840b4b98470d6fe476d7b1aad126c583728",
+      "size": 11467826,
+      "url": "https://walllbf.github.io/mote-ota/ota/stable/v0.3.0/346c3d5fa11fc9b7b9a3c9f5e684b840b4b98470d6fe476d7b1aad126c583728/mote-darwin-arm64"
+    },
+    "linux-amd64": {
+      "sha256": "fd0c2bc14c77843eea821d3e7f087f5bc1efd068510d951640f8586d68f00eea",
+      "size": 12185760,
+      "url": "https://walllbf.github.io/mote-ota/ota/stable/v0.3.0/fd0c2bc14c77843eea821d3e7f087f5bc1efd068510d951640f8586d68f00eea/mote-linux-amd64"
+    },
+    "linux-arm64": {
+      "sha256": "a5ad690d3d1265d942ebc3b63524da309d343ad49030aeaf219f83362666395f",
+      "size": 11272352,
+      "url": "https://walllbf.github.io/mote-ota/ota/stable/v0.3.0/a5ad690d3d1265d942ebc3b63524da309d343ad49030aeaf219f83362666395f/mote-linux-arm64"
+    },
+    "windows-amd64": {
+      "sha256": "cd5d8cc8a12a039d05ab5dc74e2a7350e69eb4408f579592b2d7621a52ce8edd",
+      "size": 12737024,
+      "url": "https://walllbf.github.io/mote-ota/ota/stable/v0.3.0/cd5d8cc8a12a039d05ab5dc74e2a7350e69eb4408f579592b2d7621a52ce8edd/mote-windows-amd64.exe"
+    }
+  },
+  "version": "0.3.0"
+}
